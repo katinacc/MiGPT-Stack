@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_migptgui_gui=self.webpackChunk_migptgui_gui||[]).push([[860],{4650:(t,n,u)=>{u.r(n),u.d(n,{IconSvgPaths16:()=>c,IconSvgPaths20:()=>i,getIconPaths:()=>g,iconNameToPathsRecordKey:()=>r});var e=u(5624),c=u(4633),i=u(6402),a=u(9853);function g(t,n){var u=(0,e.fL)(t);return n===a.l.STANDARD?c[u]:i[u]}function r(t){return(0,e.fL)(t)}}}]);

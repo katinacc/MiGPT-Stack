@@ -1,0 +1,9 @@
+node_modules
+# dist 随仓库分发，便于 clone 后直接运行
+.DS_Store
+.yarn
+.env
+.bot.json
+.mi.json
+.migpt.js
+*.db*

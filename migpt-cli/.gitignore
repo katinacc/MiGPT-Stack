@@ -1,0 +1,29 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+# dist 需要随仓库分发：start.sh / start.bat 直接运行 dist/index.js，
+# 不提交会导致 clone 后无法一键启动。
+coverage
+/tmp
+/out-tsc
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+
+# misc
+/.sass-cache
+npm-debug.log
+.env
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# 自定义
+/.nx
+/apps/cli/testrobot
+/apps/cli/migptgui.json
+/packages/gui/webpack-report.html

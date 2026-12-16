@@ -1,0 +1,43 @@
+# ===== WorkBuddy 工作区内容：禁止推送 =====
+.workbuddy/
+
+# ===== 敏感信息：含真实凭据的调试残留，禁止推送 =====
+_v.json
+_deep.json
+小米验证链接.txt
+.mi.json
+.bot.json
+migptgui.json
+renew.json
+migptgui-backup-*.json
+*.backup.json
+data/
+
+# ===== 依赖与构建缓存（体积大 / 平台相关，不入库） =====
+**/node_modules/
+**/.nx/
+**/coverage/
+**/.turbo/
+
+# ===== 环境变量与本地配置 =====
+.env
+.env.*
+!.env.example
+
+# ===== 日志与临时文件 =====
+*.log
+npm-debug.log*
+/tmp/
+/out-tsc/
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== 数据库（运行期生成） =====
+*.db
+*.db-journal
+*.db-wal
+*.db-shm

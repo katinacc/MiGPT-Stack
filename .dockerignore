@@ -1,0 +1,24 @@
+# 依赖在本地会被重新安装（含 workspace 软链接与平台相关二进制）
+migpt-cli/node_modules
+mi-gpt/node_modules
+**/node_modules
+
+# 构建缓存与日志
+migpt-cli/.nx
+**/.nx
+*.log
+npm-debug.log*
+
+# 版本控制与编辑器
+.git
+.gitignore
+.vscode
+.idea
+
+# 宿主系统产生的会话/配置/备份，避免把本地登录态打进镜像
+.migptgui
+*.backup.json
+migptgui-backup-*.json
+
+# 文档与辅助脚本（镜像内用不到）
+*.md

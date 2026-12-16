@@ -1,0 +1,22 @@
+services:
+  migpt-stack:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: migpt-stack:local
+    container_name: migpt-stack
+    restart: unless-stopped
+    ports:
+      - "36592:36592"
+    environment:
+      # 容器内时区，保证续期时间显示正确
+      TZ: Asia/Shanghai
+      # 登录凭证（可自行修改）
+      MIGPT_USER: admin
+      MIGPT_PWD: admin123
+      PORT: "36592"
+    volumes:
+      # 持久化配置/会话/续期状态；宿主机首次运行会自动创建该目录
+      - ./data/.migptgui:/root/.migptgui
+    stdin_open: true
+    tty: true
